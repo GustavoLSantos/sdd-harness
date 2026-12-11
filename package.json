@@ -1,0 +1,13 @@
+{
+  "name": "sdd-harness",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Harness experimental para medir o efeito da politica de contexto entre fases do SDD",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "sdd": "node src/cli.ts",
+    "init": "node src/cli.ts init",
+    "status": "node src/cli.ts status"
+  }
+}

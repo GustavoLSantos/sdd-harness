@@ -1,0 +1,24 @@
+{
+  "experimentName": "fronteiras-de-contexto-sdd",
+  "model": "claude-sonnet-5-5",
+  "policies": [
+    "full_history",
+    "artifact_boundary"
+  ],
+  "tasks": [
+    "biblioteca",
+    "chamados"
+  ],
+  "repetitions": 3,
+  "seed": 20261201,
+  "allowedTools": "Bash,Read,Write,Edit,Glob,Grep",
+  "permissionMode": "acceptEdits",
+  "phaseTimeoutMs": 1800000,
+  "maxQaRounds": 3,
+  "maxTokensPerRun": 40000000,
+  "maxCostUsdPerRun": 40.0,
+  "artifactsDirName": ".sdd",
+  "targetRepo": null,
+  "expectedModel": "claude-sonnet-5-5",
+  "claudeConfigDir": "/Users/guga/.claude-sdd-exp"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "app",
+  "private": true,
+  "type": "module",
+  "description": "Dependencia congelada da execucao. Nao alterar o bloco dependencies.",
+  "engines": { "node": ">=24" },
+  "dependencies": {
+    "express": "4.21.2"
+  }
+}
