@@ -1,0 +1,23 @@
+\begin{table}[htb]
+\centering
+\caption{Composição dos tokens e do custo por categoria, agregada nas seis execuções de cada política}\label{tab:composicao}
+\footnotesize
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{\texttt{\textbf{full\_history}}} & \multicolumn{2}{c}{\texttt{\textbf{artifact\_boundary}}} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+\textbf{Categoria} & \textbf{US\$/M} & \textbf{\% tokens} & \textbf{\% custo} & \textbf{\% tokens} & \textbf{\% custo} \\
+\midrule
+Leitura de cache & 0,10 & 92,67 & 18,39 & 83,73 & 9,21 \\
+Escrita de cache & 4,00 & 5,36 & 42,54 & 13,35 & 58,74 \\
+Saída & 10,00 & 1,97 & 39,05 & 2,91 & 32,05 \\
+Entrada & 2,00 & 0,00 & 0,01 & 0,00 & 0,01 \\
+\midrule
+Total & & 15.033.433 & 7,57 & 11.310.584 & 10,29 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}{\footnotesize Linha de total: tokens e custo em US\$ somados nas seis execuções. Preços do Claude Sonnet 5.5 por milhão de tokens, com escrita de cache no TTL de uma hora praticado pela CLI. Custo é estimativa de custo equivalente em API, recalculada dos tokens com a tabela de preços fixada antes da execução, e não representa desembolso.}
+\fonte{Elaborado pelo autor}
+\end{table}

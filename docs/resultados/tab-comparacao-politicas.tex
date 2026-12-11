@@ -1,0 +1,26 @@
+\begin{table}[htb]
+\centering
+\caption{Comparação entre políticas de transferência de contexto, seis execuções por política}\label{tab:comparacao-politicas}
+\footnotesize
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\textbf{Métrica} & \texttt{\textbf{full\_history}} & \texttt{\textbf{artifact\_boundary}} & $\boldsymbol{\Delta}$ & $\boldsymbol{p}$ & $\boldsymbol{\delta}$ \\
+\midrule
+Tokens totais & 2.023.732 {\scriptsize[2.005.097; 2.098.681]} & 1.879.833 {\scriptsize[1.512.767; 2.053.011]} & $-$7,1\% & 0,180 & $-$0,50 \\
+Leitura de cache & 1.847.657 {\scriptsize[1.826.336; 1.916.656]} & 1.571.550 {\scriptsize[1.205.161; 1.757.491]} & $-$14,9\% & 0,041 & $-$0,72 \\
+Escrita de cache & 131.912 {\scriptsize[130.074; 135.300]} & 253.363 {\scriptsize[246.464; 258.562]} & +92,1\% & 0,002 & +1,00 \\
+Tokens de saída & 48.685 {\scriptsize[47.349; 49.808]} & 55.094 {\scriptsize[54.076; 55.758]} & +13,2\% & 0,015 & +0,83 \\
+Tokens de entrada & 42 {\scriptsize[42; 44]} & 63 {\scriptsize[53; 70]} & +50,0\% & 0,039 & +0,69 \\
+Custo estimado (US\$) & 1,20 {\scriptsize[1,18; 1,22]} & 1,70 {\scriptsize[1,67; 1,73]} & +41,7\% & 0,002 & +1,00 \\
+Duração (s) & 321 {\scriptsize[315; 328]} & 370 {\scriptsize[366; 375]} & +15,3\% & 0,004 & +0,94 \\
+Chamadas de ferramenta & 33 {\scriptsize[25; 35]} & 40 {\scriptsize[36; 41]} & +21,5\% & 0,104 & +0,58 \\
+Rodadas de QA & 1 {\scriptsize[1; 1]} & 1 {\scriptsize[1; 1]} & 0,0\% & 1,000 & 0,00 \\
+Corretude (\%) & 100 {\scriptsize[100; 100]} & 100 {\scriptsize[100; 100]} & 0,0\% & 1,000 & 0,00 \\
+Juiz, média (0 a 2) & 2,00 {\scriptsize[2,00; 2,00]} & 2,00 {\scriptsize[2,00; 2,00]} & 0,0\% & 1,000 & 0,00 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}{\footnotesize Mediana com quartis [Q1; Q3]. $\Delta$: diferença das medianas de \texttt{artifact\_boundary} em relação a \texttt{full\_history}. $p$: Mann-Whitney bilateral exato, indicativo dado o tamanho amostral. $\delta$: delta de Cliff, em que $\pm 1$ indica separação completa. Métricas de processo excluem a fase do juiz. Custo é estimativa de custo equivalente em API, recalculada dos tokens com a tabela de preços fixada antes da execução, e não representa desembolso.}
+\fonte{Elaborado pelo autor}
+\end{table}

@@ -1,0 +1,22 @@
+\begin{table}[htb]
+\centering
+\caption{Custo e cache por fase, mediana das seis execuções de cada política}\label{tab:custo-fase}
+\footnotesize
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Custo (US\$)}} & \multicolumn{2}{c}{\textbf{Leitura de cache}} & \multicolumn{2}{c}{\textbf{Escrita de cache}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+\textbf{Fase} & \textbf{FH} & \textbf{AB} & \textbf{FH} & \textbf{AB} & \textbf{FH} & \textbf{AB} \\
+\midrule
+\textit{specify} & 0,211 & 0,212 & 73.447 & 73.469 & 33.179 & 33.202 \\
+\textit{plan} & 0,194 & 0,265 & 150.670 & 81.281 & 23.359 & 39.468 \\
+\textit{tasks} & 0,147 & 0,258 & 215.718 & 85.356 & 18.450 & 41.918 \\
+\textit{implement} & 0,413 & 0,531 & 721.587 & 465.448 & 35.373 & 68.071 \\
+\textit{qa} & 0,259 & 0,462 & 713.201 & 673.077 & 23.784 & 72.887 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}{\footnotesize FH: \texttt{full\_history}. AB: \texttt{artifact\_boundary}. Custo recalculado dos tokens consumidos na própria fase, porque em sessão retomada a CLI reporta custo cumulativo, que não pode ser somado por fase. Custo é estimativa de custo equivalente em API, recalculada dos tokens com a tabela de preços fixada antes da execução, e não representa desembolso.}
+\fonte{Elaborado pelo autor}
+\end{table}

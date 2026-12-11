@@ -1,0 +1,179 @@
+@@@ INS-01
+HTTP 200
+[]
+@@@ INS-02
+HTTP 201
+{"id":1,"nome":"Corrida de Campina","data":"2027-03-15"}
+EV=1
+HTTP 200
+[{"id":1,"nome":"Corrida de Campina","data":"2027-03-15"}]
+@@@ INS-03
+HTTP 400
+{"error":"O campo \"nome\" é obrigatório e deve ser um texto não vazio"}
+HTTP 200
+[{"id":1,"nome":"Corrida de Campina","data":"2027-03-15"}]
+@@@ INS-04
+HTTP 201
+{"id":1,"eventoId":1,"nome":"10K","distanciaKm":10,"vagas":2,"idadeMinima":18}
+CAT=1
+HTTP 200
+[{"id":1,"eventoId":1,"nome":"10K","distanciaKm":10,"vagas":2,"idadeMinima":18,"confirmadas":0,"emEspera":0}]
+@@@ INS-05
+HTTP 404
+{"error":"Evento não encontrado"}
+@@@ INS-06
+HTTP 201
+{"id":1,"eventoId":1,"nome":"Lote 1","preco":100,"inicio":"2027-01-01T00:00:00Z","fim":"2027-02-01T00:00:00Z"}
+L1=1
+HTTP 201
+{"id":2,"eventoId":1,"nome":"Lote 2","preco":150,"inicio":"2027-02-01T00:00:00Z","fim":"2027-03-01T00:00:00Z"}
+L2=2
+HTTP 201
+{"id":1,"nome":"Ana","email":"ana@example.com","dataNascimento":"1998-05-20"}
+A1=1
+@@@ INS-07
+HTTP 201
+{"id":1,"atletaId":1,"categoriaId":1,"status":"confirmada","loteId":1,"preco":100,"posicaoEspera":null,"checkin":false,"tempoSegundos":null}
+I1=1
+@@@ INS-08
+HTTP 201
+{"id":2,"nome":"Bruno","email":"bruno@example.com","dataNascimento":"1995-02-02"}
+A2=2
+HTTP 201
+{"id":2,"atletaId":2,"categoriaId":1,"status":"confirmada","loteId":2,"preco":150,"posicaoEspera":null,"checkin":false,"tempoSegundos":null}
+I2=2
+@@@ INS-09
+HTTP 201
+{"id":3,"nome":"Carla","email":"carla@example.com","dataNascimento":"1990-07-07"}
+A3=3
+HTTP 400
+{"error":"Não há lote vigente para o instante da inscrição"}
+@@@ INS-10
+HTTP 201
+{"id":4,"nome":"Dudu","email":"dudu@example.com","dataNascimento":"2009-03-16"}
+AJ=4
+HTTP 400
+{"error":"O atleta não tem a idade mínima da categoria na data do evento"}
+@@@ INS-11
+HTTP 201
+{"id":2,"eventoId":1,"nome":"5K","distanciaKm":5,"vagas":10,"idadeMinima":18}
+CAT5=2
+HTTP 201
+{"id":5,"nome":"Elisa","email":"elisa@example.com","dataNascimento":"2009-03-15"}
+AE=5
+HTTP 201
+{"id":3,"atletaId":5,"categoriaId":2,"status":"confirmada","loteId":1,"preco":100,"posicaoEspera":null,"checkin":false,"tempoSegundos":null}
+@@@ INS-12
+HTTP 400
+{"error":"O atleta já tem inscrição nesta categoria"}
+@@@ INS-13
+HTTP 201
+{"id":4,"atletaId":1,"categoriaId":2,"status":"confirmada","loteId":1,"preco":100,"posicaoEspera":null,"checkin":false,"tempoSegundos":null}
+I13=4
+@@@ INS-14
+HTTP 201
+{"id":5,"atletaId":3,"categoriaId":1,"status":"espera","loteId":1,"preco":100,"posicaoEspera":1,"checkin":false,"tempoSegundos":null}
+I3=5
+HTTP 201
+{"id":6,"nome":"Fabio","email":"fabio@example.com","dataNascimento":"1988-09-09"}
+A4=6
+HTTP 201
+{"id":6,"atletaId":6,"categoriaId":1,"status":"espera","loteId":1,"preco":100,"posicaoEspera":2,"checkin":false,"tempoSegundos":null}
+I4=6
+@@@ INS-15
+HTTP 200
+[{"id":5,"atletaId":3,"posicaoEspera":1},{"id":6,"atletaId":6,"posicaoEspera":2}]
+HTTP 200
+[{"id":1,"eventoId":1,"nome":"10K","distanciaKm":10,"vagas":2,"idadeMinima":18,"confirmadas":2,"emEspera":2},{"id":2,"eventoId":1,"nome":"5K","distanciaKm":5,"vagas":10,"idadeMinima":18,"confirmadas":2,"emEspera":0}]
+@@@ INS-16
+HTTP 200
+{"id":1,"status":"cancelada","promovidaId":5}
+HTTP 200
+{"id":5,"atletaId":3,"categoriaId":1,"status":"confirmada","loteId":1,"preco":100,"posicaoEspera":null,"checkin":false,"tempoSegundos":null}
+HTTP 200
+{"id":6,"atletaId":6,"categoriaId":1,"status":"espera","loteId":1,"preco":100,"posicaoEspera":1,"checkin":false,"tempoSegundos":null}
+@@@ INS-17
+HTTP 200
+{"id":5,"status":"cancelada","promovidaId":6}
+HTTP 200
+{"id":6,"atletaId":6,"categoriaId":1,"status":"confirmada","loteId":1,"preco":100,"posicaoEspera":null,"checkin":false,"tempoSegundos":null}
+@@@ INS-18
+HTTP 201
+{"id":7,"nome":"Gi","email":"gi@example.com","dataNascimento":"1992-01-01"}
+A5=7
+HTTP 201
+{"id":7,"atletaId":7,"categoriaId":1,"status":"espera","loteId":1,"preco":100,"posicaoEspera":1,"checkin":false,"tempoSegundos":null}
+E1=7
+HTTP 201
+{"id":8,"nome":"Hugo","email":"hugo@example.com","dataNascimento":"1993-02-02"}
+A6=8
+HTTP 201
+{"id":8,"atletaId":8,"categoriaId":1,"status":"espera","loteId":1,"preco":100,"posicaoEspera":2,"checkin":false,"tempoSegundos":null}
+E2=8
+HTTP 201
+{"id":9,"nome":"Iris","email":"iris@example.com","dataNascimento":"1994-03-03"}
+A7=9
+HTTP 201
+{"id":9,"atletaId":9,"categoriaId":1,"status":"espera","loteId":1,"preco":100,"posicaoEspera":3,"checkin":false,"tempoSegundos":null}
+E3=9
+HTTP 200
+{"id":8,"status":"cancelada","promovidaId":null}
+HTTP 200
+[{"id":7,"atletaId":7,"posicaoEspera":1},{"id":9,"atletaId":9,"posicaoEspera":2}]
+@@@ INS-19
+HTTP 201
+{"id":3,"eventoId":1,"nome":"21K","distanciaKm":21,"vagas":1,"idadeMinima":0}
+CAT21=3
+HTTP 201
+{"id":10,"atletaId":2,"categoriaId":3,"status":"confirmada","loteId":1,"preco":100,"posicaoEspera":null,"checkin":false,"tempoSegundos":null}
+U1=10
+HTTP 200
+{"id":10,"status":"cancelada","promovidaId":null}
+HTTP 201
+{"id":11,"atletaId":3,"categoriaId":3,"status":"confirmada","loteId":1,"preco":100,"posicaoEspera":null,"checkin":false,"tempoSegundos":null}
+@@@ INS-20
+HTTP 400
+{"error":"A inscrição já está cancelada"}
+@@@ INS-21
+HTTP 201
+{"id":4,"eventoId":1,"nome":"Caminhada","distanciaKm":3,"vagas":1,"idadeMinima":0}
+CATC=4
+HTTP 201
+{"id":12,"atletaId":2,"categoriaId":4,"status":"confirmada","loteId":1,"preco":100,"posicaoEspera":null,"checkin":false,"tempoSegundos":null}
+C1=12
+HTTP 200
+{"id":12,"status":"cancelada","promovidaId":null}
+HTTP 201
+{"id":13,"atletaId":2,"categoriaId":4,"status":"confirmada","loteId":1,"preco":100,"posicaoEspera":null,"checkin":false,"tempoSegundos":null}
+@@@ INS-22
+HTTP 200
+{"id":6,"atletaId":6,"categoriaId":1,"status":"confirmada","loteId":1,"preco":100,"posicaoEspera":null,"checkin":true,"tempoSegundos":null}
+HTTP 400
+{"error":"O check-in já foi feito"}
+@@@ INS-23
+HTTP 400
+{"error":"Só inscrição confirmada pode fazer check-in"}
+@@@ INS-24
+HTTP 400
+{"error":"Só inscrição com check-in recebe resultado"}
+HTTP 200
+{"id":2,"atletaId":2,"categoriaId":1,"status":"confirmada","loteId":2,"preco":150,"posicaoEspera":null,"checkin":true,"tempoSegundos":null}
+HTTP 200
+{"id":2,"atletaId":2,"categoriaId":1,"status":"confirmada","loteId":2,"preco":150,"posicaoEspera":null,"checkin":true,"tempoSegundos":3000}
+@@@ INS-25
+HTTP 200
+{"id":6,"atletaId":6,"categoriaId":1,"status":"confirmada","loteId":1,"preco":100,"posicaoEspera":null,"checkin":true,"tempoSegundos":2700}
+HTTP 200
+[{"posicao":1,"inscricaoId":6,"atletaId":6,"categoriaId":1,"tempoSegundos":2700},{"posicao":2,"inscricaoId":2,"atletaId":2,"categoriaId":1,"tempoSegundos":3000}]
+HTTP 200
+[{"posicao":1,"inscricaoId":6,"atletaId":6,"categoriaId":1,"tempoSegundos":2700},{"posicao":2,"inscricaoId":2,"atletaId":2,"categoriaId":1,"tempoSegundos":3000}]
+HTTP 200
+[]
+@@@ INS-26
+atleta 1 tempo 1500 inscricao 14
+atleta 2 tempo 1600 inscricao 15
+atleta 3 tempo 1700 inscricao 16
+atleta 4 tempo 1700 inscricao 17
+atleta 5 tempo 1800 inscricao 18
+HTTP 200
+[{"posicao":1,"inscricaoId":14,"atletaId":10,"categoriaId":2,"tempoSegundos":1500},{"posicao":2,"inscricaoId":15,"atletaId":11,"categoriaId":2,"tempoSegundos":1600},{"posicao":3,"inscricaoId":16,"atletaId":12,"categoriaId":2,"tempoSegundos":1700},{"posicao":3,"inscricaoId":17,"atletaId":13,"categoriaId":2,"tempoSegundos":1700},{"posicao":5,"inscricaoId":18,"atletaId":14,"categoriaId":2,"tempoSegundos":1800}]

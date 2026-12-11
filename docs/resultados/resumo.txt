@@ -1,0 +1,58 @@
+ATENCAO: 2 experimentos com execucoes avaliadas; usando o maior.
+Experimento oficial: a8fc33c9-fe86-47fb-9cad-9b0e1c0becb1  (12 execucoes)
+  Full History       n=6
+  Artifact Boundary  n=6
+
+Reconciliacao com o banco (soma das fases sem juiz contra runs.total_tokens e cost_usd_calculated):
+  0471ac3b artifact_boundary  biblioteca  r1  dTokens=0  dCusto=0.0e+0  recalculado vs CLI=0.000%
+  0b3404a6 artifact_boundary  biblioteca  r2  dTokens=0  dCusto=-2.2e-16  recalculado vs CLI=-0.000%
+  214cdf40 artifact_boundary  biblioteca  r3  dTokens=0  dCusto=0.0e+0  recalculado vs CLI=0.000%
+  2486f040 artifact_boundary  chamados    r1  dTokens=0  dCusto=0.0e+0  recalculado vs CLI=0.000%
+  80b5ee71 artifact_boundary  chamados    r2  dTokens=0  dCusto=-2.2e-16  recalculado vs CLI=-0.000%
+  0c0b31dd artifact_boundary  chamados    r3  dTokens=0  dCusto=0.0e+0  recalculado vs CLI=0.000%
+  8230d651 full_history       biblioteca  r1  dTokens=0  dCusto=0.0e+0  recalculado vs CLI=0.000%
+  44c54019 full_history       biblioteca  r2  dTokens=0  dCusto=0.0e+0  recalculado vs CLI=0.000%
+  12a09c70 full_history       biblioteca  r3  dTokens=0  dCusto=2.2e-16  recalculado vs CLI=0.000%
+  e25384c5 full_history       chamados    r1  dTokens=0  dCusto=0.0e+0  recalculado vs CLI=-0.000%
+  f00b6f71 full_history       chamados    r2  dTokens=0  dCusto=0.0e+0  recalculado vs CLI=0.000%
+  f1df1a08 full_history       chamados    r3  dTokens=0  dCusto=2.2e-16  recalculado vs CLI=0.000%
+  OK: todas as execucoes fecham.
+
+metrica                                   Full History             Artifact Boundary   dif.     p exato  Cliff  HL
+Tokens totais           2.023.732 [2.005.097; 2.098.681]1.879.833 [1.512.767; 2.053.011]     −7,1%  0.1797  -0.50  -199.994
+Leitura de cache        1.847.657 [1.826.336; 1.916.656]1.571.550 [1.205.161; 1.757.491]    −14,9%  0.0411  -0.72  -330.175
+Escrita de cache            131.912 [130.074; 135.300]    253.363 [246.464; 258.562]    +92,1%  0.0022   1.00  118.835
+Tokens de saída                48.685 [47.349; 49.808]       55.094 [54.076; 55.758]    +13,2%  0.0152   0.83  6.182
+Tokens de entrada                          42 [42; 44]                   63 [53; 70]    +50,0%  0.0390   0.69  20
+Custo estimado (US$)                 1,20 [1,18; 1,22]             1,70 [1,67; 1,73]    +41,7%  0.0022   1.00  0,49
+Duração (s)                             321 [315; 328]                370 [366; 375]    +15,3%  0.0043   0.94  49
+Chamadas de ferramenta                     33 [25; 35]                   40 [36; 41]    +21,5%  0.1039   0.58  8
+Rodadas de QA                                 1 [1; 1]                      1 [1; 1]      0,0%  1.0000   0.00  0
+Corretude (%)                           100 [100; 100]                100 [100; 100]      0,0%  1.0000   0.00  0
+Juiz, média (0 a 2)                  2,00 [2,00; 2,00]             2,00 [2,00; 2,00]      0,0%  1.0000   0.00  0,00
+
+Composicao agregada (6 execucoes por politica, sem juiz): % dos tokens | % do custo
+  Full History
+    entrada           0.00%     0.01%
+    saida             1.97%    39.05%
+    cache_read       92.67%    18.39%
+    cache_creation    5.36%    42.54%
+  Artifact Boundary
+    entrada           0.00%     0.01%
+    saida             2.91%    32.05%
+    cache_read       83.73%     9.21%
+    cache_creation   13.35%    58.74%
+
+Por fase, mediana (custo recalculado dos tokens da propria fase):
+  Full History       specify    n=6  US$ 0.211 (media 0.208)  cr 73.447  cc 33.179  saida 7.065
+  Full History       plan       n=6  US$ 0.194 (media 0.194)  cr 150.670  cc 23.359  saida 8.513
+  Full History       tasks      n=6  US$ 0.147 (media 0.148)  cr 215.718  cc 18.450  saida 5.374
+  Full History       implement  n=6  US$ 0.413 (media 0.426)  cr 721.587  cc 35.373  saida 19.571
+  Full History       qa         n=6  US$ 0.259 (media 0.286)  cr 713.201  cc 23.784  saida 8.927
+  Artifact Boundary  specify    n=6  US$ 0.212 (media 0.212)  cr 73.469  cc 33.202  saida 7.218
+  Artifact Boundary  plan       n=6  US$ 0.265 (media 0.267)  cr 81.281  cc 39.468  saida 9.928
+  Artifact Boundary  tasks      n=6  US$ 0.258 (media 0.249)  cr 85.356  cc 41.918  saida 8.117
+  Artifact Boundary  implement  n=6  US$ 0.531 (media 0.535)  cr 465.448  cc 68.071  saida 19.101
+  Artifact Boundary  qa         n=6  US$ 0.462 (media 0.452)  cr 673.077  cc 72.887  saida 10.211
+
+Juiz (fora do processo): custo mediano US$ 0.307, tokens medianos 224.981

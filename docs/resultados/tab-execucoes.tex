@@ -1,0 +1,27 @@
+\begin{table}[htb]
+\centering
+\caption{Execuções válidas da matriz experimental}\label{tab:execucoes}
+\footnotesize
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}llcrrrrrr@{}}
+\toprule
+\textbf{Política} & \textbf{Tarefa} & \textbf{Rep.} & \textbf{Tokens} & \textbf{Leit. cache} & \textbf{Escr. cache} & \textbf{Saída} & \textbf{US\$} & \textbf{s} \\
+\midrule
+\texttt{artifact\_boundary} & biblioteca & 1$^{*}$ & 1.401.744 & 1.101.054 & 245.260 & 55.380 & 1,65 & 368 \\
+\texttt{artifact\_boundary} & biblioteca & 2 & 2.094.152 & 1.801.449 & 239.955 & 52.676 & 1,67 & 467 \\
+\texttt{artifact\_boundary} & biblioteca & 3 & 1.929.587 & 1.625.617 & 250.074 & 53.832 & 1,70 & 376 \\
+\texttt{artifact\_boundary} & chamados & 1 & 1.830.079 & 1.517.482 & 256.651 & 55.884 & 1,74 & 365 \\
+\texttt{artifact\_boundary} & chamados & 2 & 2.648.026 & 2.331.680 & 259.199 & 57.061 & 1,84 & 372 \\
+\texttt{artifact\_boundary} & chamados & 3 & 1.406.996 & 1.092.894 & 259.244 & 54.808 & 1,69 & 359 \\
+\texttt{full\_history} & biblioteca & 1 & 1.984.608 & 1.803.153 & 131.240 & 50.173 & 1,21 & 330 \\
+\texttt{full\_history} & biblioteca & 2 & 2.042.120 & 1.868.738 & 126.425 & 46.913 & 1,16 & 312 \\
+\texttt{full\_history} & biblioteca & 3 & 2.005.015 & 1.826.576 & 129.685 & 48.712 & 1,19 & 319 \\
+\texttt{full\_history} & chamados & 1 & 2.005.344 & 1.826.256 & 132.583 & 46.463 & 1,18 & 314 \\
+\texttt{full\_history} & chamados & 2 & 2.117.534 & 1.932.629 & 136.205 & 48.658 & 1,22 & 323 \\
+\texttt{full\_history} & chamados & 3 & 4.878.812 & 4.674.477 & 149.377 & 54.872 & 1,61 & 360 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}{\footnotesize $^{*}$ Segunda tentativa; a primeira foi interrompida pelo limite de uso da assinatura e permanece registrada. Todas as execuções foram aprovadas pelo QA na primeira rodada e obtiveram 100\% na suíte externa. Valores excluem a fase do juiz. Custo é estimativa de custo equivalente em API, recalculada dos tokens com a tabela de preços fixada antes da execução, e não representa desembolso.}
+\fonte{Elaborado pelo autor}
+\end{table}

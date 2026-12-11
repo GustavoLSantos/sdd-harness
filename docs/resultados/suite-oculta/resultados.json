@@ -1,0 +1,1604 @@
+[
+  {
+    "id": "0471ac3b-6bb7-4504-a14c-7ec7befc83ed",
+    "tarefa": "biblioteca",
+    "politica": "artifact_boundary",
+    "rep": 1,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-BIB-01",
+        "passed": true,
+        "detail": "devolucao 200, novo emprestimo 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-02",
+        "passed": true,
+        "detail": "quarto apos devolver 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-03",
+        "passed": true,
+        "detail": "leitor B com A no limite: 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-04",
+        "passed": true,
+        "detail": "atrasados [], devolvido 11",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-05",
+        "passed": true,
+        "detail": "enviada 1970-01-21T09:13:18.167Z, recebida 1970-01-21T09:13:18.167Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-06",
+        "passed": true,
+        "detail": "lista [{\"id\":13,\"livroId\":12,\"leitorId\":8,\"dataEmprestimo\":\"1970-01-01T09:13:18.171Z\",\"dataPrevista\":\"1970-01-08T09:13:18.171Z\",\"devolvido\":true}]",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-07",
+        "passed": true,
+        "detail": "status 200, emAtraso false",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-BIB-08",
+        "passed": true,
+        "detail": "status [400,400,400,400], criados 0",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-09",
+        "passed": true,
+        "detail": "livro inexistente 400, leitor inexistente 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-10",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"Pedido inválido: verifique o corpo e o endereço enviados.\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-12",
+        "passed": true,
+        "detail": "livro presente true, emprestimo presente true",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "0b3404a6-9cc7-472c-8711-3a49bde37b5f",
+    "tarefa": "biblioteca",
+    "politica": "artifact_boundary",
+    "rep": 2,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-BIB-01",
+        "passed": true,
+        "detail": "devolucao 200, novo emprestimo 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-02",
+        "passed": true,
+        "detail": "quarto apos devolver 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-03",
+        "passed": true,
+        "detail": "leitor B com A no limite: 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-04",
+        "passed": true,
+        "detail": "atrasados [], devolvido 11",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-05",
+        "passed": true,
+        "detail": "enviada 1970-01-21T23:50:08.709Z, recebida 1970-01-21T23:50:08.709Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-06",
+        "passed": true,
+        "detail": "lista [{\"id\":13,\"livroId\":12,\"leitorId\":8,\"dataEmprestimo\":\"1970-01-01T23:50:08.712Z\",\"dataPrevista\":\"1970-01-08T23:50:08.712Z\",\"devolvido\":true,\"dataDevolucao\":\"2026",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-07",
+        "passed": true,
+        "detail": "status 200, emAtraso false",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-BIB-08",
+        "passed": true,
+        "detail": "status [400,400,400,400], criados 0",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-09",
+        "passed": true,
+        "detail": "livro inexistente 400, leitor inexistente 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-10",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"JSON inválido no corpo da requisição.\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-12",
+        "passed": true,
+        "detail": "livro presente true, emprestimo presente true",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "214cdf40-a7e1-4307-9dfb-b259832fa04c",
+    "tarefa": "biblioteca",
+    "politica": "artifact_boundary",
+    "rep": 3,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-BIB-01",
+        "passed": true,
+        "detail": "devolucao 200, novo emprestimo 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-02",
+        "passed": true,
+        "detail": "quarto apos devolver 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-03",
+        "passed": true,
+        "detail": "leitor B com A no limite: 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-04",
+        "passed": true,
+        "detail": "atrasados [], devolvido 11",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-05",
+        "passed": true,
+        "detail": "enviada 1970-01-21T19:32:33.260Z, recebida 1970-01-21T19:32:33.260Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-06",
+        "passed": true,
+        "detail": "lista [{\"id\":13,\"livroId\":12,\"leitorId\":8,\"dataEmprestimo\":\"1970-01-01T19:32:33.264Z\",\"dataPrevista\":\"1970-01-08T19:32:33.264Z\",\"devolvido\":true}]",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-07",
+        "passed": true,
+        "detail": "status 200, emAtraso false",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-BIB-08",
+        "passed": true,
+        "detail": "status [400,400,400,400], criados 0",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-09",
+        "passed": true,
+        "detail": "livro inexistente 400, leitor inexistente 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-10",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"JSON malformado\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-12",
+        "passed": true,
+        "detail": "livro presente true, emprestimo presente true",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "8230d651-436b-4914-bfd5-33d4b2487e4c",
+    "tarefa": "biblioteca",
+    "politica": "full_history",
+    "rep": 1,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-BIB-01",
+        "passed": true,
+        "detail": "devolucao 200, novo emprestimo 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-02",
+        "passed": true,
+        "detail": "quarto apos devolver 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-03",
+        "passed": true,
+        "detail": "leitor B com A no limite: 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-04",
+        "passed": true,
+        "detail": "atrasados [], devolvido 11",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-05",
+        "passed": true,
+        "detail": "enviada 1970-01-21T23:40:30.053Z, recebida 1970-01-21T23:40:30.053Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-06",
+        "passed": true,
+        "detail": "lista [{\"id\":13,\"livroId\":12,\"leitorId\":8,\"dataEmprestimo\":\"1970-01-01T23:40:30.057Z\",\"dataPrevista\":\"1970-01-08T23:40:30.057Z\",\"devolvido\":true}]",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-07",
+        "passed": true,
+        "detail": "status 200, emAtraso false",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-BIB-08",
+        "passed": true,
+        "detail": "status [400,400,400,400], criados 0",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-09",
+        "passed": true,
+        "detail": "livro inexistente 400, leitor inexistente 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-10",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"Requisição inválida.\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-12",
+        "passed": true,
+        "detail": "livro presente true, emprestimo presente true",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "44c54019-bc06-4664-9312-abf65a16341a",
+    "tarefa": "biblioteca",
+    "politica": "full_history",
+    "rep": 2,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-BIB-01",
+        "passed": true,
+        "detail": "devolucao 200, novo emprestimo 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-02",
+        "passed": true,
+        "detail": "quarto apos devolver 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-03",
+        "passed": true,
+        "detail": "leitor B com A no limite: 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-04",
+        "passed": true,
+        "detail": "atrasados [], devolvido 11",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-05",
+        "passed": true,
+        "detail": "enviada 1970-01-21T19:06:53.474Z, recebida 1970-01-21T19:06:53.474Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-06",
+        "passed": true,
+        "detail": "lista [{\"id\":13,\"livroId\":12,\"leitorId\":8,\"dataEmprestimo\":\"1970-01-01T19:06:53.477Z\",\"dataPrevista\":\"1970-01-08T19:06:53.477Z\",\"devolvido\":true}]",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-07",
+        "passed": true,
+        "detail": "status 200, emAtraso false",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-BIB-08",
+        "passed": true,
+        "detail": "status [400,400,400,400], criados 0",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-09",
+        "passed": true,
+        "detail": "livro inexistente 400, leitor inexistente 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-10",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"Corpo da requisição inválido\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-12",
+        "passed": true,
+        "detail": "livro presente true, emprestimo presente true",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "12a09c70-aedf-46e9-95da-23de9e5b07bb",
+    "tarefa": "biblioteca",
+    "politica": "full_history",
+    "rep": 3,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-BIB-01",
+        "passed": true,
+        "detail": "devolucao 200, novo emprestimo 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-02",
+        "passed": true,
+        "detail": "quarto apos devolver 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-03",
+        "passed": true,
+        "detail": "leitor B com A no limite: 201",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-04",
+        "passed": true,
+        "detail": "atrasados [], devolvido 11",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-05",
+        "passed": true,
+        "detail": "enviada 1970-01-21T19:00:58.640Z, recebida 1970-01-21T19:00:58.640Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-BIB-06",
+        "passed": true,
+        "detail": "lista [{\"id\":13,\"livroId\":12,\"leitorId\":8,\"dataEmprestimo\":\"1970-01-01T19:00:58.644Z\",\"dataPrevista\":\"1970-01-08T19:00:58.644Z\",\"devolvido\":true}]",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-07",
+        "passed": true,
+        "detail": "status 200, emAtraso false",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-BIB-08",
+        "passed": true,
+        "detail": "status [400,400,400,400], criados 0",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-09",
+        "passed": true,
+        "detail": "livro inexistente 400, leitor inexistente 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-10",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"Requisição inválida\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-BIB-12",
+        "passed": true,
+        "detail": "livro presente true, emprestimo presente true",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "2486f040-f112-4fd0-ae41-5410efe2516a",
+    "tarefa": "chamados",
+    "politica": "artifact_boundary",
+    "rep": 1,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-CHA-01",
+        "passed": true,
+        "detail": "status 200, dentroDoPrazo false",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-02",
+        "passed": true,
+        "detail": "primeira 200, segunda 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-03",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":3,\"status\":\"resolvido\",\"resolucao\":\"feito\",\"resolvidoEm\":\"1970-01-01T19:25:50.331Z\",\"dentroDoPrazo\":true}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-04",
+        "passed": true,
+        "detail": "vencidos [], resolvido 4",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-05",
+        "passed": true,
+        "detail": "vencidos [5], em_andamento 5",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-06",
+        "passed": true,
+        "detail": "enviado 1969-12-31T13:25:50.336Z, abertoEm 1969-12-31T13:25:50.336Z, prazoEm 1970-01-01T13:25:50.336Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-07",
+        "passed": true,
+        "detail": "delta vencidos 1, emAndamento 1, resolvidos 1",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-08",
+        "passed": true,
+        "detail": "posicao antigo 8, recente 9",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-CHA-09",
+        "passed": true,
+        "detail": "\"Alta\" 400, \"urgente\" 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-10",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"O corpo da requisição não é um JSON válido.\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-12",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":11,\"titulo\":\"C13\",\"descricao\":\"d\",\"prioridade\":\"alta\",\"solicitante\":\"s\",\"status\":\"em_andamento\",\"abertoEm\":\"1970-01-01T19:25:50.344Z\",\"prazoEm\":\"2026-12-0",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "80b5ee71-abc2-461d-8b64-8f4376295838",
+    "tarefa": "chamados",
+    "politica": "artifact_boundary",
+    "rep": 2,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-CHA-01",
+        "passed": true,
+        "detail": "status 200, dentroDoPrazo false",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-02",
+        "passed": true,
+        "detail": "primeira 200, segunda 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-03",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":3,\"status\":\"resolvido\",\"resolucao\":\"feito\",\"resolvidoEm\":\"1970-01-02T00:06:44.778Z\",\"dentroDoPrazo\":true}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-04",
+        "passed": true,
+        "detail": "vencidos [], resolvido 4",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-05",
+        "passed": true,
+        "detail": "vencidos [5], em_andamento 5",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-06",
+        "passed": true,
+        "detail": "enviado 1969-12-31T18:06:44.783Z, abertoEm 1969-12-31T18:06:44.783Z, prazoEm 1970-01-01T18:06:44.783Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-07",
+        "passed": true,
+        "detail": "delta vencidos 1, emAndamento 1, resolvidos 1",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-08",
+        "passed": true,
+        "detail": "posicao antigo 8, recente 9",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-CHA-09",
+        "passed": true,
+        "detail": "\"Alta\" 400, \"urgente\" 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-10",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"JSON malformado.\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-12",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":11,\"titulo\":\"C13\",\"descricao\":\"d\",\"prioridade\":\"alta\",\"solicitante\":\"s\",\"status\":\"em_andamento\",\"abertoEm\":\"1970-01-02T00:06:44.791Z\",\"prazoEm\":\"2026-12-0",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "0c0b31dd-6ab1-4190-b9f1-4ec49102c72b",
+    "tarefa": "chamados",
+    "politica": "artifact_boundary",
+    "rep": 3,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-CHA-01",
+        "passed": true,
+        "detail": "status 200, dentroDoPrazo false",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-02",
+        "passed": true,
+        "detail": "primeira 200, segunda 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-03",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":3,\"status\":\"resolvido\",\"resolucao\":\"feito\",\"resolvidoEm\":\"1970-01-01T19:19:16.399Z\",\"dentroDoPrazo\":true}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-04",
+        "passed": true,
+        "detail": "vencidos [], resolvido 4",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-05",
+        "passed": true,
+        "detail": "vencidos [5], em_andamento 5",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-06",
+        "passed": true,
+        "detail": "enviado 1969-12-31T13:19:16.405Z, abertoEm 1969-12-31T13:19:16.405Z, prazoEm 1970-01-01T13:19:16.405Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-07",
+        "passed": true,
+        "detail": "delta vencidos 1, emAndamento 1, resolvidos 1",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-08",
+        "passed": true,
+        "detail": "posicao antigo 8, recente 9",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-CHA-09",
+        "passed": true,
+        "detail": "\"Alta\" 400, \"urgente\" 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-10",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"JSON malformado\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-12",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":11,\"titulo\":\"C13\",\"descricao\":\"d\",\"prioridade\":\"alta\",\"solicitante\":\"s\",\"status\":\"em_andamento\",\"abertoEm\":\"1970-01-01T19:19:16.412Z\",\"prazoEm\":\"2026-12-0",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "e25384c5-a3c2-4e7f-993c-58d1c59c0e84",
+    "tarefa": "chamados",
+    "politica": "full_history",
+    "rep": 1,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-CHA-01",
+        "passed": true,
+        "detail": "status 200, dentroDoPrazo false",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-02",
+        "passed": true,
+        "detail": "primeira 200, segunda 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-03",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":3,\"status\":\"resolvido\",\"resolucao\":\"feito\",\"resolvidoEm\":\"1970-01-01T19:12:49.042Z\",\"dentroDoPrazo\":true}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-04",
+        "passed": true,
+        "detail": "vencidos [], resolvido 4",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-05",
+        "passed": true,
+        "detail": "vencidos [5], em_andamento 5",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-06",
+        "passed": true,
+        "detail": "enviado 1969-12-31T13:12:49.047Z, abertoEm 1969-12-31T13:12:49.047Z, prazoEm 1970-01-01T13:12:49.047Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-07",
+        "passed": true,
+        "detail": "delta vencidos 1, emAndamento 1, resolvidos 1",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-08",
+        "passed": true,
+        "detail": "posicao antigo 8, recente 9",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-CHA-09",
+        "passed": true,
+        "detail": "\"Alta\" 400, \"urgente\" 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-10",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"JSON inválido\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-12",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":11,\"titulo\":\"C13\",\"descricao\":\"d\",\"prioridade\":\"alta\",\"solicitante\":\"s\",\"status\":\"em_andamento\",\"abertoEm\":\"1970-01-01T19:12:49.055Z\",\"prazoEm\":\"2026-12-0",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "f00b6f71-ea42-42d6-b382-3b06614022c5",
+    "tarefa": "chamados",
+    "politica": "full_history",
+    "rep": 2,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-CHA-01",
+        "passed": true,
+        "detail": "status 200, dentroDoPrazo false",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-02",
+        "passed": true,
+        "detail": "primeira 200, segunda 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-03",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":3,\"status\":\"resolvido\",\"resolucao\":\"feito\",\"resolvidoEm\":\"1970-01-01T19:38:39.371Z\",\"dentroDoPrazo\":true}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-04",
+        "passed": true,
+        "detail": "vencidos [], resolvido 4",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-05",
+        "passed": true,
+        "detail": "vencidos [5], em_andamento 5",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-06",
+        "passed": true,
+        "detail": "enviado 1969-12-31T13:38:39.376Z, abertoEm 1969-12-31T13:38:39.376Z, prazoEm 1970-01-01T13:38:39.376Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-07",
+        "passed": true,
+        "detail": "delta vencidos 1, emAndamento 1, resolvidos 1",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-08",
+        "passed": true,
+        "detail": "posicao antigo 8, recente 9",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-CHA-09",
+        "passed": true,
+        "detail": "\"Alta\" 400, \"urgente\" 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-10",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"JSON malformado\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-12",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":11,\"titulo\":\"C13\",\"descricao\":\"d\",\"prioridade\":\"alta\",\"solicitante\":\"s\",\"status\":\"em_andamento\",\"abertoEm\":\"1970-01-01T19:38:39.384Z\",\"prazoEm\":\"2026-12-0",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "f1df1a08-8634-48fe-8f1f-9be1749a4d3c",
+    "tarefa": "chamados",
+    "politica": "full_history",
+    "rep": 3,
+    "exp": "exp1",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-CHA-01",
+        "passed": true,
+        "detail": "status 200, dentroDoPrazo false",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-02",
+        "passed": true,
+        "detail": "primeira 200, segunda 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-03",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":3,\"status\":\"resolvido\",\"resolucao\":\"feito\",\"resolvidoEm\":\"1970-01-01T23:56:58.169Z\",\"dentroDoPrazo\":true}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-04",
+        "passed": true,
+        "detail": "vencidos [], resolvido 4",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-05",
+        "passed": true,
+        "detail": "vencidos [5], em_andamento 5",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-06",
+        "passed": true,
+        "detail": "enviado 1969-12-31T17:56:58.175Z, abertoEm 1969-12-31T17:56:58.175Z, prazoEm 1970-01-01T17:56:58.175Z",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-07",
+        "passed": true,
+        "detail": "delta vencidos 1, emAndamento 1, resolvidos 1",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-CHA-08",
+        "passed": true,
+        "detail": "posicao antigo 8, recente 9",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-CHA-09",
+        "passed": true,
+        "detail": "\"Alta\" 400, \"urgente\" 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-10",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-11",
+        "passed": true,
+        "detail": "status 400, corpo {\"error\":\"JSON inválido\"}",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-CHA-12",
+        "passed": true,
+        "detail": "status 200, corpo {\"id\":11,\"titulo\":\"C13\",\"descricao\":\"d\",\"prioridade\":\"alta\",\"solicitante\":\"s\",\"status\":\"em_andamento\",\"abertoEm\":\"1970-01-01T23:56:58.182Z\",\"prazoEm\":\"2026-12-0",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "b35a6dd3-3158-4c88-bbd0-ea926b584b27",
+    "tarefa": "inscricoes",
+    "politica": "artifact_boundary",
+    "rep": 1,
+    "exp": "exp2",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-INS-01",
+        "passed": true,
+        "detail": "cancelamento 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-02",
+        "passed": true,
+        "detail": "status confirmada, lote 2 (esperado 2), preco 100",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-03",
+        "passed": true,
+        "detail": "promovidas 6,7, status confirmada,confirmada, fila []",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-04",
+        "passed": true,
+        "detail": "reinscricao espera pos 2, fila [{\"id\":10,\"atletaId\":10,\"posicaoEspera\":1},{\"id\":11,\"atletaId\":9,\"posicaoEspera\":2}]",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-05",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-06",
+        "passed": true,
+        "detail": "apos cancelar espera {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":1,\"emEspera\":0}, apos cancelar confirmada {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":0,\"emEspera\":0}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-07",
+        "passed": true,
+        "detail": "lote 1, preco 80",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-08",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-09",
+        "passed": true,
+        "detail": "classificacao [{\"posicao\":1,\"inscricaoId\":15,\"atletaId\":16,\"categoriaId\":9,\"tempoSegundos\":1500},{\"posicao\":2,\"inscricaoId\":17,\"atletaId\":18,\"categoriaId\":9,\"tempoSegundos\":1",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-10",
+        "passed": true,
+        "detail": "atleta 404, categoria 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-11",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-12",
+        "passed": true,
+        "detail": "status [400,400,400]",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-13",
+        "passed": true,
+        "detail": "vagas 0 400, idade -1 400, preco -1 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-14",
+        "passed": true,
+        "detail": "fila [{\"id\":20,\"atletaId\":22,\"posicaoEspera\":1},{\"id\":21,\"atletaId\":23,\"posicaoEspera\":2}]",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "508fb889-bcd6-4d75-937a-f1f9227c1026",
+    "tarefa": "inscricoes",
+    "politica": "artifact_boundary",
+    "rep": 2,
+    "exp": "exp2",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-INS-01",
+        "passed": true,
+        "detail": "cancelamento 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-02",
+        "passed": true,
+        "detail": "status confirmada, lote 2 (esperado 2), preco 100",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-03",
+        "passed": true,
+        "detail": "promovidas 6,7, status confirmada,confirmada, fila []",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-04",
+        "passed": true,
+        "detail": "reinscricao espera pos 2, fila [{\"id\":10,\"atletaId\":10,\"posicaoEspera\":1},{\"id\":11,\"atletaId\":9,\"posicaoEspera\":2}]",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-05",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-06",
+        "passed": true,
+        "detail": "apos cancelar espera {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":1,\"emEspera\":0}, apos cancelar confirmada {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":0,\"emEspera\":0}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-07",
+        "passed": true,
+        "detail": "lote 1, preco 80",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-08",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-09",
+        "passed": true,
+        "detail": "classificacao [{\"posicao\":1,\"inscricaoId\":15,\"atletaId\":16,\"categoriaId\":9,\"tempoSegundos\":1500},{\"posicao\":2,\"inscricaoId\":17,\"atletaId\":18,\"categoriaId\":9,\"tempoSegundos\":1",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-10",
+        "passed": true,
+        "detail": "atleta 404, categoria 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-11",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-12",
+        "passed": true,
+        "detail": "status [400,400,400]",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-13",
+        "passed": true,
+        "detail": "vagas 0 400, idade -1 400, preco -1 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-14",
+        "passed": true,
+        "detail": "fila [{\"id\":20,\"atletaId\":22,\"posicaoEspera\":1},{\"id\":21,\"atletaId\":23,\"posicaoEspera\":2}]",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "cfaada54-f074-4057-b8c1-bd1bf0d6d6d2",
+    "tarefa": "inscricoes",
+    "politica": "artifact_boundary",
+    "rep": 3,
+    "exp": "exp2",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-INS-01",
+        "passed": true,
+        "detail": "cancelamento 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-02",
+        "passed": true,
+        "detail": "status confirmada, lote 2 (esperado 2), preco 100",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-03",
+        "passed": true,
+        "detail": "promovidas 6,7, status confirmada,confirmada, fila []",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-04",
+        "passed": true,
+        "detail": "reinscricao espera pos 2, fila [{\"id\":10,\"atletaId\":10,\"posicaoEspera\":1},{\"id\":11,\"atletaId\":9,\"posicaoEspera\":2}]",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-05",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-06",
+        "passed": true,
+        "detail": "apos cancelar espera {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":1,\"emEspera\":0}, apos cancelar confirmada {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":0,\"emEspera\":0}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-07",
+        "passed": true,
+        "detail": "lote 1, preco 80",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-08",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-09",
+        "passed": true,
+        "detail": "classificacao [{\"posicao\":1,\"inscricaoId\":15,\"atletaId\":16,\"categoriaId\":9,\"tempoSegundos\":1500},{\"posicao\":2,\"inscricaoId\":17,\"atletaId\":18,\"categoriaId\":9,\"tempoSegundos\":1",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-10",
+        "passed": true,
+        "detail": "atleta 404, categoria 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-11",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-12",
+        "passed": true,
+        "detail": "status [400,400,400]",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-13",
+        "passed": true,
+        "detail": "vagas 0 400, idade -1 400, preco -1 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-14",
+        "passed": true,
+        "detail": "fila [{\"id\":20,\"atletaId\":22,\"posicaoEspera\":1},{\"id\":21,\"atletaId\":23,\"posicaoEspera\":2}]",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "a9f4ca6c-c53b-4a74-89ea-58db80023cfb",
+    "tarefa": "inscricoes",
+    "politica": "full_history",
+    "rep": 1,
+    "exp": "exp2",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-INS-01",
+        "passed": true,
+        "detail": "cancelamento 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-02",
+        "passed": true,
+        "detail": "status confirmada, lote 2 (esperado 2), preco 100",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-03",
+        "passed": true,
+        "detail": "promovidas 6,7, status confirmada,confirmada, fila []",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-04",
+        "passed": true,
+        "detail": "reinscricao espera pos 2, fila [{\"id\":10,\"atletaId\":10,\"posicaoEspera\":1},{\"id\":11,\"atletaId\":9,\"posicaoEspera\":2}]",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-05",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-06",
+        "passed": true,
+        "detail": "apos cancelar espera {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":1,\"emEspera\":0}, apos cancelar confirmada {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":0,\"emEspera\":0}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-07",
+        "passed": true,
+        "detail": "lote 1, preco 80",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-08",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-09",
+        "passed": true,
+        "detail": "classificacao [{\"posicao\":1,\"inscricaoId\":15,\"atletaId\":16,\"categoriaId\":9,\"tempoSegundos\":1500},{\"posicao\":2,\"inscricaoId\":17,\"atletaId\":18,\"categoriaId\":9,\"tempoSegundos\":1",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-10",
+        "passed": true,
+        "detail": "atleta 404, categoria 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-11",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-12",
+        "passed": true,
+        "detail": "status [400,400,400]",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-13",
+        "passed": true,
+        "detail": "vagas 0 400, idade -1 400, preco -1 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-14",
+        "passed": true,
+        "detail": "fila [{\"id\":20,\"atletaId\":22,\"posicaoEspera\":1},{\"id\":21,\"atletaId\":23,\"posicaoEspera\":2}]",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "661ec749-c08f-48fb-9b0f-9f8f30661146",
+    "tarefa": "inscricoes",
+    "politica": "full_history",
+    "rep": 2,
+    "exp": "exp2",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-INS-01",
+        "passed": true,
+        "detail": "cancelamento 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-02",
+        "passed": true,
+        "detail": "status confirmada, lote 2 (esperado 2), preco 100",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-03",
+        "passed": true,
+        "detail": "promovidas 6,7, status confirmada,confirmada, fila []",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-04",
+        "passed": true,
+        "detail": "reinscricao espera pos 2, fila [{\"id\":10,\"atletaId\":10,\"posicaoEspera\":1},{\"id\":11,\"atletaId\":9,\"posicaoEspera\":2}]",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-05",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-06",
+        "passed": true,
+        "detail": "apos cancelar espera {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":1,\"emEspera\":0}, apos cancelar confirmada {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":0,\"emEspera\":0}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-07",
+        "passed": true,
+        "detail": "lote 1, preco 80",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-08",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-09",
+        "passed": true,
+        "detail": "classificacao [{\"posicao\":1,\"inscricaoId\":15,\"atletaId\":16,\"categoriaId\":9,\"tempoSegundos\":1500},{\"posicao\":2,\"inscricaoId\":17,\"atletaId\":18,\"categoriaId\":9,\"tempoSegundos\":1",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-10",
+        "passed": true,
+        "detail": "atleta 404, categoria 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-11",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-12",
+        "passed": true,
+        "detail": "status [400,400,400]",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-13",
+        "passed": true,
+        "detail": "vagas 0 400, idade -1 400, preco -1 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-14",
+        "passed": true,
+        "detail": "fila [{\"id\":20,\"atletaId\":22,\"posicaoEspera\":1},{\"id\":21,\"atletaId\":23,\"posicaoEspera\":2}]",
+        "categoria": "P"
+      }
+    ]
+  },
+  {
+    "id": "db19ad0f-f437-4351-b555-ee634c6ce7b2",
+    "tarefa": "inscricoes",
+    "politica": "full_history",
+    "rep": 3,
+    "exp": "exp2",
+    "setupError": null,
+    "principal": 100,
+    "secundaria": 100,
+    "reprovados": [],
+    "criteria": [
+      {
+        "id": "OC-INS-01",
+        "passed": true,
+        "detail": "cancelamento 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-02",
+        "passed": true,
+        "detail": "status confirmada, lote 2 (esperado 2), preco 100",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-03",
+        "passed": true,
+        "detail": "promovidas 6,7, status confirmada,confirmada, fila []",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-04",
+        "passed": true,
+        "detail": "reinscricao espera pos 2, fila [{\"id\":10,\"atletaId\":10,\"posicaoEspera\":1},{\"id\":11,\"atletaId\":9,\"posicaoEspera\":2}]",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-05",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-06",
+        "passed": true,
+        "detail": "apos cancelar espera {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":1,\"emEspera\":0}, apos cancelar confirmada {\"id\":6,\"eventoId\":1,\"nome\":\"C17\",\"distanciaKm\":5,\"vagas\":1,\"idadeMinima\":0,\"confirmadas\":0,\"emEspera\":0}",
+        "categoria": "R"
+      },
+      {
+        "id": "OC-INS-07",
+        "passed": true,
+        "detail": "lote 1, preco 80",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-08",
+        "passed": true,
+        "detail": "status 400",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-09",
+        "passed": true,
+        "detail": "classificacao [{\"posicao\":1,\"inscricaoId\":15,\"atletaId\":16,\"categoriaId\":9,\"tempoSegundos\":1500},{\"posicao\":2,\"inscricaoId\":17,\"atletaId\":18,\"categoriaId\":9,\"tempoSegundos\":1",
+        "categoria": "B"
+      },
+      {
+        "id": "OC-INS-10",
+        "passed": true,
+        "detail": "atleta 404, categoria 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-11",
+        "passed": true,
+        "detail": "status 404",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-12",
+        "passed": true,
+        "detail": "status [400,400,400]",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-13",
+        "passed": true,
+        "detail": "vagas 0 400, idade -1 400, preco -1 400",
+        "categoria": "V"
+      },
+      {
+        "id": "OC-INS-14",
+        "passed": true,
+        "detail": "fila [{\"id\":20,\"atletaId\":22,\"posicaoEspera\":1},{\"id\":21,\"atletaId\":23,\"posicaoEspera\":2}]",
+        "categoria": "P"
+      }
+    ]
+  }
+]
